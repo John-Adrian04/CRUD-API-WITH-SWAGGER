@@ -1,0 +1,3 @@
+Discuss: Why is API documentation important in real projects? discuss this in sentence, simple understanding
+
+API documentation is important in real projects because it helps developers understand how to use the API correctly, saving time and avoiding mistakes. It explains what the API can do, how to connect with it, and what kind of data to send or expect. Good documentation makes it easier for teams to work together, speeds up development, and reduces the need for support or guesswork. Without clear documentation, developers can get confused, which leads to delays and bugs in the project.
